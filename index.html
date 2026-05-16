@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repaso de JavaScript</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+
+    <nav class="sidebar">
+        <h2>JS Repaso</h2>
+        <ul>
+            <li><a href="#variables">Variables y Tipos</a></li>
+            <li><a href="#operadores">Operadores</a></li>
+            <li><a href="#condicionales">Condicionales</a></li>
+            <li><a href="#bucles">Bucles</a></li>
+            <li><a href="#arrays">Arrays</a></li>
+            <li><a href="#funciones">Funciones</a></li>
+            <li><a href="#dom">DOM</a></li>
+            <li><a href="#eventos">Eventos</a></li>
+            <li><a href="#math">Math</a></li>
+            <li><a href="#strings">Strings</a></li>
+            <li><a href="#fechas">Fechas</a></li>
+            <li><a href="#formularios">Formularios</a></li>
+            <li><a href="#errores">Errores Típicos</a></li>
+        </ul>
+    </nav>
+
+
+    <main class="content">
+        <h1>Repaso JavaScript</h1>
+
+
+        <section id="variables" class="card">
+            <h2>Variables y Constantes</h2>
+            <p class="descripcion">Las variables y las constantes son palabras para almacenar datos que usaremos despues. En JS usamos <code>let</code> para variables que cambian y <code>const</code> para constantes. Los tipos basicos son: String, Number, Boolean y Null.</p>
+            <pre><code>let edad = 20; // Número
+const nombre = "Ana"; // String
+let esEstudiante = true; // Boolean</code></pre>
+            <p class="explicacion"><strong>Explicación:</strong> Declaramos una variable <code>edad</code>, una constante <code>nombre</code>, y un valor booleano.</p>
+        </section>
+
+
+        <section id="operadores" class="card">
+            <h2>Operadores</h2>
+            <p class="descripcion">Tenemos operaciones matematicas (<code>+</code>, <code>-</code>, <code>*</code>, <code>/</code>) i comparaciones (<code>===</code>, <code>!==</code>, <code>></code>, <code><</code>).</p>
+            <pre><code>let resultado = 10 + 5; // 15
+let esMayor = 18 > 10; // true</code></pre>
+            <p class="explicacion"><strong>Explicación:</strong> Sumamos dos números y luego comparamos si 18 es mayor que 10.</p>
+        </section>
+
+
+        <section id="condicionales" class="card">
+            <h2>Condicionales (if / else)</h2>
+            <p class="descripcion">Permiten poner una condicion, donde si se culmple hay una derterminada accion, y si no pasa otra.</p>
+            <pre><code>let nota = 7;
+if (nota >= 5) {
+    console.log("Aprobado");
+} else {
+    console.log("Suspendido");
+}</code></pre>
+            <p class="explicacion"><strong>Explicación:</strong> Si la variable <code>nota</code> es mayor o igual a 5, se ejecuta Aprobado; si no se cumple, ejecuta Suspendido.</p>
+        </section>
+
+
+        <section id="bucles" class="card">
+            <h2>Bucles (for / while)</h2>
+            <p class="descripcion">Se utilizan para repetir una o varias acciones mientras se cumpla una condicion.</p>
+            <pre><code>for (let i = 0; i < 3; i++) {
+    console.log("Vuelta número: " + i);
+}</code></pre>
+            <p class="explicacion"><strong>Explicación:</strong> El bucle empieza con <code>i = 0</code>, se ejecuta mientras <code>i</code> sea menor que 3, e incrementa <code>i</code> en 1 en cada iteracion.</p>
+        </section>
+
+
+        <section id="arrays" class="card">
+            <h2>Arrays</h2>
+            <p class="descripcion">Son listas de elementos puestos entre <code>""</code>. Cada elemento ocupa una posicion que empieza siempre en 0.</p>
+            <pre><code>let frutas = ["Manzana", "Plátano", "Naranja"];
+console.log(frutas[1]); // Imprime: Plátano</code></pre>
+            <p class="explicacion"><strong>Explicación:</strong> Creamos una lista de tres elementos y accedemos al segundo elemento.</p>
+        </section>
+
+
+        <section id="funciones" class="card">
+            <h2>Funciones</h2>
+            <p class="descripcion">Bloques de código diseñados para realizar una tarea especifica. Pueden recibir parametros y retornar un valor.</p>
+            <pre><code>function saludar(usuario) {
+    return "Hola, " + usuario;
+}
+console.log(saludar("Carlos"));</code></pre>
+            <p class="explicacion"><strong>Explicación:</strong> Definimos la función <code>saludar</code> i ponemos el parametro <code>usuario</code> y devuelve un string personalizado.</p>
+        </section>
+
+
+        <section id="dom" class="card">
+            <h2>DOM (Document Object Model)</h2>
+            <p class="descripcion">Es la estructura de árbol que representa el HTML. JS la utiliza para modificar elementos, textos, clases o atributos de la página.</p>
+            <pre><code>const titulo = document.getElementById("mi-titulo");
+titulo.textContent = "Nuevo Texto";</code></pre>
+            <p class="explicacion"><strong>Explicación:</strong> Seleccionamos un elemento HTML por su ID y modificamos el texto que lleva dentro.</p>
+        </section>
+
+
+        <section id="eventos" class="card">
+            <h2>Eventos</h2>
+            <p class="descripcion">Acciones que ocurren en el navegador (clicks, pulsar teclas, mover el ratón) a las que podemos reaccionar con codigo.</p>
+            <div class="demo-box">
+                <button id="btn-evento">¡Hazme click!</button>
+                <p id="txt-evento">Esperando click...</p>
+            </div>
+            <pre><code>const boton = document.getElementById("btn-evento");
+boton.addEventListener("click", () => {
+    document.getElementById("txt-evento").textContent = "¡Botón pulsado!";
+});</code></pre>
+            <p class="explicacion"><strong>Explicación:</strong> Escuchamos el evento <code>click</code> en el botón. Al dispararse, ejecuta una función que cambia el texto de abajo.</p>
+        </section>
+
+
+        <section id="math" class="card">
+            <h2>Objeto Math</h2>
+            <p class="descripcion">Objeto de JS que contiene constantes y funciones matemáticas (como generar números aleatorios).</p>
+            <div class="demo-box">
+                <button id="btn-math">Generar número aleatorio (1-100)</button>
+                <p id="res-math">Número: --</p>
+            </div>
+            <pre><code>let aleatorio = Math.floor(Math.random() * 100) + 1;</code></pre>
+            <p class="explicacion"><strong>Explicación:</strong> <code>Math.random()</code> da un decimal entre 0 y 1, lo multiplicamos por 100 y <code>Math.floor()</code> elimina los decimales redondeando hacia abajo.</p>
+        </section>
+
+
+        <section id="strings" class="card">
+            <h2>Strings</h2>
+            <p class="descripcion">Cadenas de texto. Tienen propiedades como <code>length</code> (longitud).</p>
+            <pre><code>let texto = "JavaScript";
+console.log(texto.length); // 10</code></pre>
+            <p class="explicacion"><strong>Explicación:</strong> Medimos cuántos caracteres componen la palabra.</p>
+        </section>
+
+
+        <section id="fechas" class="card">
+            <h2>Fechas</h2>
+            <p class="descripcion">Permite trabajar con fechas y horas del sistema.</p>
+            <pre><code>let hoy = new Date();
+let anioActual = hoy.getFullYear();</code></pre>
+            <p class="explicacion"><strong>Explicación:</strong> Instanciamos un nuevo objeto de fecha con <code>new Date()</code>.</p>
+        </section>
+
+
+        <section id="formularios" class="card">
+            <h2>Formularios</h2>
+            <p class="descripcion">Permiten capturar datos del usuario.</p>
+            <div class="demo-box">
+                <form id="mi-formulario">
+                    <input type="text" id="input-nombre" placeholder="Escribe tu nombre" required>
+                    <button type="submit">Enviar</button>
+                </form>
+                <p id="res-formulario"></p>
+            </div>
+            <pre><code>form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    let valor = input.value;
+});</code></pre>
+            <p class="explicacion"><strong>Explicación:</strong> Capturamos el evento de envío, detenemos la recarga automática con <code>e.preventDefault()</code> y leemos lo que el usuario escribió en el input.</p>
+        </section>
+
+
+        <section id="errores" class="card">
+            <h2>Errores Típicos en Exámenes</h2>
+            <ul style="padding-left: 20px; margin-bottom: 15px;">
+                <li><strong>Confundir <code>=</code> con <code>===</code>:</strong> Un solo igual asigna valor mientras que tres iguales comparan igualdad de valor y tipo.</li>
+                <li><strong>Olvidar los paréntesis:</strong>Al invocar funciones <code>miFuncion()</code>.</li>
+            </ul>
+            <pre><code>// ERROR: if (nota = 10) -> Esto asigna 10, siempre dará true.
+// CORRECTO: if (nota === 10) -> Esto compara correctamente.</code></pre>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
